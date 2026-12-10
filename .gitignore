@@ -1,0 +1,26 @@
+# Dataset (54k images - cloned automatically by preprocessing.py)
+HMBD-v1/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Model weights & training logs (for the rest of the team)
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+saved_models/
+logs/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
